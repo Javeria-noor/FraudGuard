@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Users/HP/AppData/Local/Programs/Python/Python313/python.exe -m pip install xgboost)",
+      "Bash(mkdir -p \"d:/coding_with_javi/vs_agent/fraud detection/fraud_detection/data\")",
+      "Bash(cp \"d:/coding_with_javi/vs_agent/fraud detection/fraud_detection/{data,models,utils}/creditcard.csv\" \"d:/coding_with_javi/vs_agent/fraud detection/fraud_detection/data/creditcard.csv\")"
+    ]
+  }
+}
