@@ -194,25 +194,7 @@ This project demonstrates:
 
 ---
 
-## 🚢 Deploy to Cloud (Free)
 
-### Option A: Streamlit Community Cloud ⭐ (Recommended)
-```bash
-# 1. Push to GitHub
-git add .
-git commit -m "Deploy fraud detection app"
-git push origin main
-
-# 2. Go to https://share.streamlit.io
-# 3. Sign in with GitHub
-# 4. Deploy → Instant public URL
-```
-
-### Option B: Hugging Face Spaces
-1. Create space at https://huggingface.co/spaces
-2. Select Streamlit SDK
-3. Upload files
-4. Auto-deployed with free URL
 
 ---
 
